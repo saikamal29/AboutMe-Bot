@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "hi there"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! I'm Kamal's digital twin. How can I assist you today?"
+  }
+]
